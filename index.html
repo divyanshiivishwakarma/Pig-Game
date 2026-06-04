@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width='device-width', initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="piggame.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="screen">
+      <div class="left-screen">
+        <h1 class="player player--0">PLAYER 1</h1>
+        <h1 class="points points--0">0</h1>
+        <div class="score">
+          <h3>CURRENT</h3>
+          <p class="score--0">0</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn newgame">🔁 New Game</button>
+        <img class="dice" src="dice-2.png" />
+        <button class="btn rolldice">🎲 Roll Dice</button>
+        <button class="btn hold">📥 Hold</button>
+      </div>
+      <div class="right-screen">
+        <h1 class="player player--1">PLAYER 2</h1>
+        <h1 class="points points--1">0</h1>
+        <div class="score">
+          <h3>CURRENT</h3>
+          <p class="score--1">0</p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
